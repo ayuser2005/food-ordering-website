@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - Tasty Bites</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cart-container {
+        max-width: 1000px;
+        margin: 50px auto;
+        padding: 20px;
+        background: #fff;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .cart-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #ccc;
+        padding: 15px 0;
+    }
+
+    .cart-item img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .cart-item-details {
+        flex: 1;
+        margin-left: 20px;
+    }
+
+    .cart-item h4 {
+        margin: 0 0 10px;
+    }
+
+    .cart-total {
+        text-align: right;
+        font-size: 1.3rem;
+        margin-top: 20px;
+    }
+
+    .cart-buttons {
+        text-align: right;
+        margin-top: 20px;
+    }
+
+    .cart-buttons .btn {
+        padding: 10px 20px;
+        margin-left: 10px;
+        background-color: #ff6347;
+        border: none;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+    <div class="cart-container">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-total" id="cart-total"></div>
+    <div class="cart-buttons">
+      <a href="index.html" class="btn">Continue Shopping</a>
+      <a href="#order" class="btn">Place Order</a>
+    </div>
+</div>
+
+<script src="cart.js"></script>
+
+
+  <div class="cart-container">
+    <h2>Your Cart</h2>
+
+    <div class="cart-item">
+      <img src="p-1.jpg" alt="Burger">
+      <div class="cart-item-details">
+        <h4>Tasty Burger</h4>
+        <p>Quantity: 2</p>
+        <p>Price: ₹300</p>
+      </div>
+      <button class="btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+      <img src="p-2.jpg" alt="Cake">
+      <div class="cart-item-details">
+        <h4>Tasty Cake</h4>
+        <p>Quantity: 1</p>
+        <p>Price: ₹500</p>
+      </div>
+      <button class="btn">Remove</button>
+    </div>
+
+    <div class="cart-total">
+      <strong>Total: ₹800</strong>
+    </div>
+
+    <div class="cart-buttons">
+      <a href="index.html" class="btn">Continue Shopping</a>
+      <a href="#order" class="btn">Place Order</a>
+    </div>
+  </div>
+
+</body>
+</html>
